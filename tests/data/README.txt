@@ -1,0 +1,1 @@
+Place a sample PDF named sample.pdf here for ingestion tests.
